@@ -40,9 +40,9 @@ topic_v2:
     internal-label: Insights
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 43d0b6e49ef882ec365442c8f4f720af0080feea
+source-git-commit: 9036174783322b99f30951561e34fb21e211e32e
 workflow-type: tm+mt
-source-wordcount: '3172'
+source-wordcount: '3151'
 ht-degree: 0%
 ---
 # Enriquecimiento del catálogo
@@ -132,11 +132,7 @@ Después de instalar las extensiones de enriquecimiento de catálogo y servicios
 
 >[!NOTE]
 >
->El menú **[!UICONTROL AI Product Discovery]** también enumera **[!UICONTROL Product Details Page Enrichment (Beta)]**. El enriquecimiento de la página de detalles del producto está en versión beta y aún no está disponible de forma general.
-
->[!NOTE]
->
->El menú **[!UICONTROL AI Product Discovery]** también enumera **[!UICONTROL Product Details Page Enrichment (Beta)]**. El enriquecimiento de la página de detalles del producto está en versión beta y aún no está disponible de forma general.
+>El menú **[!UICONTROL AI Product Discovery]** también enumera **[!UICONTROL Product Details Page Enrichment]**, donde puede revisar las sugerencias de enriquecimiento para páginas de detalles del producto.
 
 ### Configuración del enriquecimiento del catálogo {#configure-catalog-enrichment}
 
