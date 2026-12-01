@@ -1,9 +1,9 @@
 ---
 title: Vistas de catálogo
-description: Conozca cuáles son las vistas de catálogo y cómo crearlas para organizar el catálogo de productos por estructura empresarial, políticas y precios.
+description: Descubra cuáles son las vistas de catálogo y cómo crearlas para proyectos B2C y B2B con el fin de organizar su catálogo de productos por estructura empresarial, políticas y precios.
 role: Admin, Developer
 recommendations: noCatalog
-badgeSaas: label="Solo SaaS" type="Positive" url="https://experienceleague.adobe.com/es/docs/commerce/user-guides/product-solutions" tooltip="Se aplica solo a instancias de Adobe Commerce as a Cloud Service aprovisionadas con CCDM (infraestructura de SaaS administrada por Adobe)."
+badgeSaas: label="Solo SaaS" type="Positive" url="https://experienceleague.adobe.com/en/docs/commerce/user-guides/product-solutions" tooltip="Se aplica solo a instancias de Adobe Commerce as a Cloud Service aprovisionadas con CCDM (infraestructura de SaaS administrada por Adobe)."
 product_v2:
   - id: eadea719-cf89-469b-a6fd-a236a7138047
     internal-label: Commerce
@@ -16,9 +16,9 @@ topic_v2:
     internal-label: Optimization
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 8fbcfcdeb13c452a45e872d939e129703ac5abab
+source-git-commit: e0d8136c987c9896a5474ed390b54917023f21b7
 workflow-type: tm+mt
-source-wordcount: '997'
+source-wordcount: '1010'
 ht-degree: 0%
 ---
 
@@ -72,9 +72,9 @@ Utilice este flujo de trabajo cuando la implementación B2C requiera que las vis
 1. Asocie los libros de precios relevantes con la vista de catálogo mediante [configuración de la disponibilidad del libro de precios](pricebooks.md).
 1. Cree la vista de catálogo.
 
-## Vistas del catálogo B2B
+## Administrar vistas de catálogo para catálogos compartidos B2B
 
-Para implementaciones B2B, la sincronización nativa genera vistas de catálogo, directivas y libros de precios a partir de la configuración B2B en Commerce Foundation. Administre el catálogo B2B subyacente y las relaciones de compañía en Commerce Foundation, en lugar de crear manualmente estructuras duplicadas en CCDM.
+Para implementaciones B2B, la sincronización nativa genera vistas de catálogo, directivas y libros de precios desde la compañía B2B y la configuración de catálogo compartido en Commerce Foundation. Administre el catálogo B2B subyacente y las relaciones de compañía en Commerce Foundation, en lugar de crear manualmente estructuras duplicadas en CCDM.
 
 Para obtener instrucciones de configuración, consulte [Crear un catálogo compartido](../../b2b/catalog-shared-create.md) y [Asignar compañías a un catálogo compartido](../../b2b/catalog-shared-assign-companies.md).
 
@@ -127,7 +127,7 @@ En el caso de implementaciones B2B, confirme también que las estructuras de cat
 
 ## Contenido relacionado
 
-- [Introducción a Adobe Commerce as a Cloud Service](https://experienceleague.adobe.com/es/docs/commerce/cloud-service/getting-started)
+- [Introducción a Adobe Commerce as a Cloud Service](https://experienceleague.adobe.com/en/docs/commerce/cloud-service/getting-started)
 - [Resumen del catálogo compartido Adobe Commerce B2B](../../b2b/catalog-shared.md)
-- [Notas de la versión de Adobe Commerce as a Cloud Service](https://experienceleague.adobe.com/es/docs/commerce/cloud-service/release-notes)
+- [Notas de la versión de Adobe Commerce as a Cloud Service](https://experienceleague.adobe.com/en/docs/commerce/cloud-service/release-notes)
 - [Sincronización de catálogo](data-sync.md)
