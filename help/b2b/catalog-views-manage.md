@@ -3,7 +3,7 @@ title: Administrar configuración de vista de catálogo
 description: Obtenga información sobre cómo revisar las vistas de catálogo de Adobe Commerce Optimizer creadas para los catálogos compartidos B2B y asignar las claves de acceso restringido que los protegen.
 feature: B2B, Companies, Catalog Management
 last-update: 2026-11-11
-badgePaas: label="Solo PaaS" type="Informative" url="https://experienceleague.adobe.com/en/docs/commerce/user-guides/product-solutions" tooltip="Se aplica solo a proyectos de Adobe Commerce en la nube (infraestructura PaaS administrada por Adobe) y a proyectos locales."
+badgePaas: label="Solo PaaS" type="Informative" url="https://experienceleague.adobe.com/es/docs/commerce/user-guides/product-solutions" tooltip="Se aplica solo a proyectos de Adobe Commerce en la nube (infraestructura PaaS administrada por Adobe) y a proyectos locales."
 product_v2:
   - id: eadea719-cf89-469b-a6fd-a236a7138047
     internal-label: Commerce
