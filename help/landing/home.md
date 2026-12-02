@@ -47,8 +47,8 @@ topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
 nudge: true
-last-update: 2026-11-24
-source-git-commit: ea6fbfe3c5ee9872df3a6b1fabdf78e66fa9a571
+last-update: 2026-12-02
+source-git-commit: af5db1ef78349812478aeeefd12191dfb48ed058
 workflow-type: tm+mt
 source-wordcount: '828'
 ht-degree: 0%
