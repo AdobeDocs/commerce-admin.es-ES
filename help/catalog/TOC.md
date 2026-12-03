@@ -4,9 +4,9 @@ user-guide-description: Información completa sobre las funciones de administrac
 breadcrumb-title: Administración de catálogos
 role: Admin, Leader, User
 feature: Catalog Management
-source-git-commit: 58face244f8963cdd5eb8da355f60c34e223b591
+source-git-commit: 0e60b2175ace55a37507a68444b5afca807cb631
 workflow-type: tm+mt
-source-wordcount: '252'
+source-wordcount: '250'
 ht-degree: 1%
 ---
 
@@ -87,7 +87,6 @@ ht-degree: 1%
     + [Diseño](settings-advanced-design.md)
     + [Configuración automática](product-autosettings.md)
     + [Opciones de regalo](product-gift-options.md)
-    + [Enriquecimiento del catálogo](catalog-enrichment.md)
 + Atributos del producto {#product-attributes}
   + [Resumen de atributos](product-attributes.md)
   + [Tipo de entrada de atributo](attributes-input-types.md)
@@ -97,4 +96,4 @@ ht-degree: 1%
     + [Crear y eliminar atributos](attribute-product-create.md)
     + [Actualizaciones masivas](bulk-product-attribute-update.md)
     + [Conjuntos de atributos](attribute-sets.md)
-+ [Volver a las guías del usuario de administración](https://experienceleague.adobe.com/es/docs/commerce-admin/user-guides/home)
++ [Volver a las guías del usuario de administración](https://experienceleague.adobe.com/en/docs/commerce-admin/user-guides/home)
