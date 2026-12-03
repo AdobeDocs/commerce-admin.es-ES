@@ -24,9 +24,9 @@ level_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4bf2ad3e392f1a53859b647f64419736acc8d997
+source-git-commit: f93a1277fb568674c4df853bf30758896d0100c8
 workflow-type: tm+mt
-source-wordcount: '222'
+source-wordcount: '167'
 ht-degree: 0%
 ---
 # Menú [!UICONTROL Catalog]
@@ -70,9 +70,3 @@ Cree la estructura [category](categories.md) que es la base de la navegación de
 En tiendas con Adobe Commerce B2B instalado y habilitado, [catálogos compartidos](/help/b2b/catalog-shared.md) te permiten poner precios personalizados a disposición de diferentes empresas.
 
 ![Productos de catálogo compartido](./assets/shared-catalog-setup.png){width="700" zoomable="yes"}
-
-## [!UICONTROL Catalog enrichment]
-
-[!BADGE Solo PaaS]{type=Informative url="https://experienceleague.adobe.com/es/docs/commerce/user-guides/product-solutions" tooltip="Se aplica solo a proyectos de Adobe Commerce en la nube (infraestructura PaaS administrada por Adobe) y a proyectos locales."}
-
-Use [enriquecimiento de catálogo](catalog-enrichment.md) para revisar y aplicar mejoras sugeridas por IA a nombres de productos y descripciones largas para que su catálogo se represente con precisión en LLM y en la detección asistida por IA.
