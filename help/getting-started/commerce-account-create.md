@@ -1,6 +1,6 @@
 ---
-title: Cree y acceda a su cuenta de [!DNL Commerce]
-description: Obtenga información acerca de las cuentas de [!DNL Commerce] que administran los productos y servicios que ha adquirido.
+title: Cree y acceda a su cuenta de Commerce
+description: Obtenga información sobre cómo crear una cuenta de [!DNL Commerce], iniciar sesión con un Adobe ID, vincular su ID de MAGE, restablecer su contraseña y compartir el acceso a la cuenta con usuarios de confianza.
 badgePaas: label="Solo PaaS" type="Informative" url="https://experienceleague.adobe.com/es/docs/commerce/user-guides/product-solutions" tooltip="Se aplica solo a proyectos de Adobe Commerce en la nube (infraestructura PaaS administrada por Adobe) y a proyectos locales."
 exl-id: 45f938c8-9bd9-4bd3-ac12-cce722a61e03
 feature: User Account
@@ -8,6 +8,10 @@ TQID: 'https://experienceleague.adobe.com/yLnMGRFDtzHhx0bEg5QhKJWc2cr-psvuq9RMEh
 product_v2:
   - id: eadea719-cf89-469b-a6fd-a236a7138047
     internal-label: Commerce
+  - id: b974b164-8a4e-43b8-a9e2-8e67ec131677
+    internal-label: Commerce on Prem
+  - id: cdf0c6dd-1717-4e20-9530-a24eee57088b
+    internal-label: Commerce on Cloud
 feature_v2:
   - id: bd989d82-1e15-4534-88db-f1f51dd77ffa
     internal-label: Accounts
@@ -31,70 +35,59 @@ level_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: acc7571574eb9c7e96911266897350a77913488e
+source-git-commit: 456a5854b8cd7af3f29c1b2458f4d965ae44fa32
 workflow-type: tm+mt
-source-wordcount: '1133'
+source-wordcount: '1779'
 ht-degree: 0%
 ---
-# Acceder a su cuenta de [!DNL Commerce]
+# Cree y acceda a su cuenta de [!DNL Commerce]
 
-Una cuenta de [!DNL Commerce] es el punto de acceso central para administrar los servicios de Adobe Commerce para los proyectos de Adobe Commerce implementados en la infraestructura en la nube o de forma local. En el panel de cuentas, puede ver suscripciones, administrar las claves de API de los servicios de Commerce, revisar la información de facturación histórica y colaborar con otros usuarios de su organización.
+para los proyectos de Adobe Commerce implementados en la infraestructura en la nube o de forma local, una cuenta de [!DNL Commerce] es el punto de acceso central para administrar los servicios de Adobe Commerce. Desde el panel de cuentas, puede ver suscripciones, administrar las claves de API de [!DNL Commerce] Services, revisar la información de facturación histórica y colaborar con otros usuarios de su organización.
 
-Si necesitas [enviar tu primer ticket](https://experienceleague.adobe.com/es/docs/support-resources/adobe-support-tools-guide/adobe-commerce-support/adobe-commerce-help-center-user-guide#support-case) o administrar tu relación con Adobe Commerce, en lugar de trabajar en una tienda específica, empieza creando o accediendo a tu cuenta de [!DNL Commerce].
+Hay dos identificadores involucrados al acceder a una cuenta de [!DNL Commerce]:
 
-Puede acceder a su cuenta de [!DNL Commerce] desde el sitio web de [!DNL Commerce]. En el panel de cuentas, puedes ver información relacionada con los productos y servicios que has comprado y proporcionar [acceso compartido](https://experienceleague.adobe.com/es/docs/support-resources/adobe-support-tools-guide/adobe-commerce-support/adobe-commerce-help-center-user-guide#provide-shared-access) a otros usuarios. Algunos datos, como las claves API de servicios de Commerce, solo están visibles para los propietarios de licencias.
+- Adobe ID: Inicio de sesión que utiliza para iniciar sesión en su cuenta de [!DNL Commerce].
+- ID de IMAGEN: El identificador de su cuenta de [!DNL Commerce] y sus derechos. Se genera cuando la cuenta se crea y se vincula a su Adobe ID.
 
->[!NOTE]
->
->La sección **[!UICONTROL Billing History]** de la página de cuenta [!DNL Commerce] muestra solamente las facturas creadas antes de la actualización del sistema de facturación.
->
->Si no aparecen en la lista las facturas más recientes, se han transferido al nuevo sistema y no se puede acceder a ellas desde esta página.
+Este tema le ayuda a:
+
+- Cree una cuenta de [!DNL Commerce], inicie sesión y restablezca la contraseña.
+- Comprenda [los escenarios de ID de Adobe ID e ID de MAGE](#adobe-id-and-mage-id-scenarios) en situaciones comunes.
+- Vea cómo la propiedad de [cuentas y licencias](#account-ownership-and-licenses) afectan sus derechos de acceso y asistencia, incluyendo cómo encontrar su organización de [!DNL Commerce].
+- Comparta el acceso a su cuenta.
+
+Para [enviar tu primer caso de soporte](https://experienceleague.adobe.com/es/docs/support-resources/adobe-support-tools-guide/adobe-commerce-support/adobe-commerce-help-center-user-guide#support-case) o administrar tu relación de Adobe Commerce fuera de una tienda específica, empieza creando o accediendo a tu cuenta de [!DNL Commerce].
+
+Acceda a su cuenta de [!DNL Commerce] en la [[!DNL Commerce] página de inicio de sesión de la cuenta](https://account.magento.com/customer/account/login). La información y los servicios disponibles dependen de la propiedad de la cuenta, los permisos y las autorizaciones de su organización.
+
+Por ejemplo, solo el [Propietario de la licencia](#account-ownership-and-licenses) puede generar las claves de API de servicios [!DNL Commerce] necesarias para conectar los servicios de [!DNL Commerce] a los espacios de datos de SaaS. De forma predeterminada, cada proyecto incluye un espacio de datos de producción y dos espacios de datos de prueba. Los usuarios compartidos no pueden generar claves en nombre del propietario de la licencia. El propietario de la licencia puede compartir claves con el equipo de desarrollo según sea necesario.
+
+La siguiente captura de pantalla muestra el panel de cuentas.
 
 ![Su cuenta de [!DNL Commerce]](./assets/home-acct.png){width="700"}
 
-El inicio de sesión de la cuenta de [!DNL Commerce] es independiente del inicio de sesión del administrador de tienda. Normalmente, utilizará credenciales diferentes para cada uno y el acceso a cada sistema se administra de forma independiente.
+>[!NOTE]
+>
+>La cuenta [!DNL Commerce] ya no proporciona acceso a los registros de facturación actuales. La sección [!UICONTROL Billing History] solo muestra facturas antiguas que se crearon antes de que Adobe moviera la facturación a un sistema independiente. Para las facturas emitidas después de diciembre de 2024, póngase en contacto con el administrador de éxito del cliente (CSM). Estas facturas no están disponibles en la página de cuenta [!DNL Commerce].
 
-Sin embargo, un usuario que quiera optimizar sus inicios de sesión en Adobe Commerce y en los productos para empresas de Adobe puede configurar su Adobe ID para iniciar sesión en el administrador de tienda: [Configure the Commerce Admin Integration with Adobe ID](/help/getting-started/adobe-ims-config.md) en la *Guía de integración de IMS para Commerce*.
+El inicio de sesión de la cuenta de [!DNL Commerce] es independiente del inicio de sesión del administrador de tienda. Normalmente, se utilizan credenciales diferentes para cada uno y el acceso a cada sistema se administra de forma independiente. Para usar tu Adobe ID para iniciar sesión también en el administrador de la tienda, consulta [Configurar la [!DNL Commerce] integración de administración con Adobe ID](/help/getting-started/adobe-ims-config.md) en la *Guía de integración de IMS para[!DNL Commerce]*.
+
+## Crear una cuenta de [!DNL Commerce] {#create-a-commerce-account}
+
+Cualquiera puede crear una cuenta gratuita de [!DNL Commerce]. La dirección de correo electrónico que utiliza solo puede asociarse a una cuenta de [!DNL Commerce].
 
 >[!NOTE]
 >
->Después de crear la cuenta, se recomienda usar la Autenticación de doble factor (TFA) para [proteger la cuenta](commerce-account-secure.md).
-
-## Inicie sesión en su cuenta de [!DNL Commerce]
-
-Se requiere un Adobe ID para acceder a su cuenta de [!DNL Commerce]. Si tiene una cuenta existente de [!DNL Commerce] pero no ha iniciado sesión desde agosto de 2022, debe crear una Adobe ID durante el proceso de inicio de sesión. Debe completar este paso para poder iniciar sesión en su cuenta.
-
->[!WARNING]
+>Use un Adobe ID para crear y obtener acceso a una cuenta de [!DNL Commerce].
 >
->Si no encuentra la organización de Commerce al enviar un [caso de soporte](https://experienceleague.adobe.com/es/docs/support-resources/adobe-support-tools-guide/adobe-commerce-support/adobe-commerce-help-center-user-guide#support-case) de Adobe Commerce, normalmente significa lo siguiente: el propietario de la cuenta no ha creado un Adobe ID o ya existe un Adobe ID, pero no está vinculado a la cuenta de Commerce.
+>- Si no tiene una cuenta de [!DNL Commerce], puede crearla durante el proceso de registro.
+>- Si ya tienes una cuenta de [!DNL Commerce] pero no tienes una Adobe ID, consulta [Iniciar sesión en tu [!DNL Commerce] cuenta](#sign-in-to-your-commerce-account).
 
-1. Ir al sitio [[!DNL Commerce]](https://account.magento.com/customer/account/login/).
+1. Vaya a la [[!DNL Commerce] página de inicio de sesión de la cuenta](https://account.magento.com/customer/account/login/).
 
 1. Haga clic en **[!UICONTROL Sign in with Adobe ID]**.
 
-   ![Iniciar sesión con la pantalla de inicio de sesión de Adobe](./assets/sign-in-with-adobe.png){width="700"}
-
-1. Escriba su dirección de correo electrónico y haga clic en **[!UICONTROL Continue]**.
-
-   >[!TIP]
-   >
-   >Si ha utilizado una dirección de correo electrónico asociada a un MAGEID de cuenta de Commerce existente, el proceso de inicio de sesión la vincula automáticamente a su Adobe ID.
-
-## Crear una cuenta de [!DNL Commerce]
-
-Cualquiera puede crear una cuenta gratuita de [!DNL Commerce]. La dirección de correo electrónico que utiliza solo puede asociarse a una cuenta de Commerce.
-
->[!NOTE]
->
->Utilice una Adobe ID para crear y acceder a una cuenta de Commerce.
->- Si no tiene una cuenta de Commerce, puede crearla durante el proceso de registro.
->- Si ya tiene una cuenta de Commerce pero no tiene una cuenta de Adobe ID, consulte [iniciar sesión en una cuenta de Commerce](#log-in-to-your-dnl-commerce-account).
-
-1. Vaya al [[!DNL Commerce] sitio](https://account.magento.com/customer/account/login/).
-
-1. Haga clic en **[!UICONTROL Sign in with Adobe ID]**.
-
-1. Si no dispone de un Adobe ID, haga clic en **[!UICONTROL Create an account]**. De lo contrario, vaya al paso 7.
+1. Si no dispone de un Adobe ID, haga clic en **[!UICONTROL Create an account]**. De lo contrario, saltarse al último paso.
 
    ![Crear un vínculo de cuenta](./assets/account-create-link.png){width="700"}
 
@@ -108,11 +101,35 @@ Cualquiera puede crear una cuenta gratuita de [!DNL Commerce]. La dirección de 
 
    ![Introducir código de verificación](./assets/verification-code.png){width="700"}
 
-1. Una vez creada y verificada la Adobe ID, vuelva a https://account.magento.com/. Se creará un ID de IMAGEN y se vinculará automáticamente a su Adobe ID.
+1. Una vez creado y comprobado el Adobe ID, vuelva a la [[!DNL Commerce] página de inicio de sesión de la cuenta](https://account.magento.com/customer/account/login).
+
+   Se genera un ID de IMAGEN que se vincula automáticamente a su Adobe ID.
+
+>[!NOTE]
+>
+>Después de crear la cuenta, Adobe recomienda configurar la verificación de [dos pasos para tu Adobe ID](https://helpx.adobe.com/es/account/individual/sign-in-and-security/security-and-recovery/set-up-two-step-verification.html).
+
+## Inicie sesión en su cuenta de [!DNL Commerce] {#sign-in-to-your-commerce-account}
+
+Se requiere un Adobe ID para acceder a su cuenta de [!DNL Commerce]. Los usuarios con cuentas de ID de MAGE antiguas que no hayan iniciado sesión desde agosto de 2022 deben crear una Adobe ID durante el proceso de inicio de sesión con la misma dirección de correo electrónico.
+
+1. Vaya a la [[!DNL Commerce] página de inicio de sesión de la cuenta](https://account.magento.com/customer/account/login/).
+
+1. Haga clic en **[!UICONTROL Sign in with Adobe ID]**.
+
+   ![Iniciar sesión con la pantalla de inicio de sesión de Adobe](./assets/sign-in-with-adobe.png){width="700"}
+
+1. Escriba su dirección de correo electrónico y haga clic en **[!UICONTROL Continue]**.
+
+1. Para finalizar el inicio de sesión, siga las indicaciones.
+
+   Se abre el panel de cuentas de [!DNL Commerce].
 
 ## Restablecer la contraseña
 
-1. Vaya al [[!DNL Commerce] sitio](https://account.magento.com/customer/account/login/).
+Restablezca la contraseña de su Adobe ID.
+
+1. Vaya a la [[!DNL Commerce] página de inicio de sesión de la cuenta](https://account.magento.com/customer/account/login/).
 
 1. Haga clic en **[!UICONTROL Sign in with Adobe ID]**.
 
@@ -128,23 +145,61 @@ Cualquiera puede crear una cuenta gratuita de [!DNL Commerce]. La dirección de 
 
 1. Haga clic en **[!UICONTROL Continue]**.
 
-## Proporcionar acceso compartido a su cuenta de Commerce
+   Para completar el restablecimiento, siga las indicaciones.
 
-El acceso compartido le permite conceder permiso a usuarios de confianza, como compañeros, socios o administradores, para administrar su relación con Adobe Commerce en su nombre sin usar su inicio de sesión personal. Esto incluye permitir que otros abran y rastreen casos de asistencia.
+## Escenarios de ID de Adobe ID e ID de MAGE {#adobe-id-and-mage-id-scenarios}
 
-Consulte la sección [Compartir una cuenta de Commerce](/help/getting-started/commerce-account-share.md) de la Guía de introducción de Adobe Commerce para ver los pasos detallados sobre cómo configurar una cuenta compartida.
+Una cuenta clásica de [!DNL Commerce], también denominada cuenta de Magento, es la cuenta que posee su ID de MAGE y sus derechos. Lo administra desde la [[!DNL Commerce] página de inicio de sesión de la cuenta](https://account.magento.com/customer/account/login) e inicia sesión con un Adobe ID vinculado al ID de IMAGEN. Es independiente del acceso al proyecto en la nube.
 
-Para obtener instrucciones detalladas sobre cómo enviar un caso de soporte de Commerce, consulte la [guía del usuario del Centro de ayuda de Adobe Commerce](https://experienceleague.adobe.com/es/docs/support-resources/adobe-support-tools-guide/adobe-commerce-support/adobe-commerce-help-center-user-guide#support-case).
+La siguiente tabla muestra qué hacer con el Adobe ID y el ID de MAGE en cada situación y qué esperar después.
 
-## Resumen
-
-| Escenario | ¿Qué está pasando? | Qué hacer con Adobe ID | Qué hacer con el ID de MAGE/la cuenta de Commerce | Resultado |
+| Escenario | ¿Qué está pasando? | Qué hacer con Adobe ID | Qué hacer con el ID de MAGE/cuenta de [!DNL Commerce] | Resultado |
 | --- | --- | --- | --- | --- |
-| Novedades de Adobe y Commerce | Sin Adobe ID, sin ID de IMAGEN | Cree una Adobe ID cuando se le solicite durante el inicio de sesión en https://account.magento.com | Una vez creado Adobe ID, vuelva a iniciar sesión en https://account.magento.com | Se crea una cuenta de Commerce y se genera un ID de IMAGEN y se vincula al Adobe ID |
-| Tiene Adobe ID, pero aún no tiene un ID de IMAGEN | Solo utiliza otros productos de Adobe | Inicie sesión con Adobe ID en https://account.magento.com | El primer inicio de sesión correcto crea la cuenta de Commerce y el ID de MAGE | El ID de imagen se crea y se vincula automáticamente |
-| Cliente de Commerce heredado con ID de MAGE antiguo | Tiene un ID de IMAGEN histórico, pero no tiene Adobe ID | Cree una Adobe ID en https://account.adobe.com con el mismo correo electrónico que el ID de MAGE existente | Inicie sesión en https://account.magento.com con &quot;Iniciar sesión con Adobe ID&quot; | El ID de MAGE existente está vinculado al nuevo Adobe ID |
-| Adobe ID e ID de MAGE existen, pero no están vinculados | Los correos electrónicos para Adobe ID y Commerce son diferentes | Alinee el correo electrónico de Adobe ID para que coincida con el correo electrónico de la cuenta de Commerce (o viceversa, según la propiedad) | Cuando los correos electrónicos coincidan, inicie sesión con &quot;Iniciar sesión con Adobe ID&quot; en https://account.magento.com | Adobe ID se convierte en el inicio de sesión; el ID de MAGE sigue siendo el identificador del derecho |
-| Tiene Adobe ID pero &quot;sin ID de IMAGEN&quot; | No se ha iniciado sesión en https://account.magento.com | Usar el Adobe ID existente | Inicie sesión en https://account.magento.com por primera vez | Este primer inicio de sesión genera y vincula un ID de IMAGEN |
-| Solo utiliza el inicio de sesión en el proyecto de la nube (accounts.magento.cloud) | Puede acceder al proyecto de la nube, pero no a la cuenta de Commerce clásica | Continuar usando Adobe ID para el proyecto en la nube | Si se necesitan Marketplace/licencias, inicie sesión también en https://account.magento.com con la misma Adobe ID | Se crea y vincula una cuenta de Commerce clásica (con ID de MAGE) |
+| Nuevo en Adobe y [!DNL Commerce] | Sin Adobe ID, sin ID de IMAGEN | Cree una Adobe ID cuando se le solicite durante el inicio de sesión en la [[!DNL Commerce] página de inicio de sesión de la cuenta](https://account.magento.com/customer/account/login). | Una vez creado Adobe ID, vuelva a iniciar sesión. | Se crea una cuenta de [!DNL Commerce] y se genera un ID de MAGE que se vincula a Adobe ID |
+| Tiene Adobe ID, pero aún no tiene un ID de IMAGEN | Solo utiliza otros productos de Adobe o nunca ha iniciado sesión desde la página de inicio de sesión de la cuenta [!DNL Commerce]. | Inicie sesión en la [cuenta de Adobe Commerce](https://account.magento.com/customer/account/login) con un Adobe ID. | El primer inicio de sesión correcto crea la cuenta de [!DNL Commerce] y el identificador de MAGE | El ID de imagen se crea y se vincula automáticamente |
+| Cliente [!DNL Commerce] heredado con ID de MAGE antiguo | Tiene un ID de IMAGEN histórico, pero no tiene Adobe ID | Crear un Adobe ID en <https://account.adobe.com> utilizando el mismo correo electrónico que el ID de MAGE existente | Iniciar sesión en la [[!DNL Commerce] página de inicio de sesión de la cuenta](https://account.magento.com/customer/account/login) mediante **[!UICONTROL Sign in with Adobe ID]** | El ID de MAGE existente está vinculado al nuevo Adobe ID |
+| Transferencia de cuenta a un nuevo propietario o dirección de correo electrónico | La ruta correcta depende de si el propietario actual y el nuevo propietario ya tienen ID de Adobe e ID de MAGE | Identifique el tipo de transferencia en [Transferir una cuenta de Adobe Commerce](commerce-account-transfer.md). Algunas rutas de transferencia utilizan una dirección de correo electrónico temporal. | Una vez completados los cambios del correo electrónico de Adobe ID, el nuevo propietario envía una solicitud de asistencia para que el equipo de asistencia pueda actualizar los registros de la cuenta. | El nuevo propietario tiene la cuenta [!DNL Commerce]. La propiedad del proyecto en la nube no cambia. |
+| Solo utiliza el inicio de sesión en el proyecto de la nube (accounts.magento.cloud) | Puede acceder al proyecto en la nube, pero no a la cuenta clásica de [!DNL Commerce]. | Continúe utilizando Adobe ID para el proyecto de la nube | Si se necesitan Marketplace/licencias, inicie sesión en la [[!DNL Commerce] página de inicio de sesión de la cuenta](https://account.magento.com/customer/account/login) con la misma Adobe ID. | Se crea una cuenta de [!DNL Commerce] clásica y un ID de MAGE que se vinculan al Adobe ID. El acceso al proyecto en la nube sigue siendo independiente. Para conectar los inicios de sesión de accounts.magento.cloud y Magento.com, consulte [Vínculo Magento.com e inicios de sesión de cuenta de accounts.magento.cloud](https://experienceleague.adobe.com/es/docs/commerce-knowledge-base/kb/faq/linking-magento-com-and-accounts-magento-cloud-account-logins). |
 
-Si un usuario cree que debería tener derechos de Commerce pero no ve un ID de MAGE, el siguiente paso predeterminado es iniciar sesión en https://account.magento.com con su Adobe ID para que se pueda crear o vincular correctamente una cuenta de Commerce y un ID de MAGE.
+Si espera [!DNL Commerce] derechos pero no ve un ID de MAGE, inicie sesión en la [[!DNL Commerce] cuenta](https://account.magento.com/customer/account/login) con el Adobe ID que usa la dirección de correo electrónico asociada con esos derechos. Si el ID de IMAGEN o los derechos siguen sin aparecer, póngase en contacto con el servicio de asistencia o con el propietario de la cuenta.
+
+## Propiedad de la cuenta y licencias {#account-ownership-and-licenses}
+
+La propiedad de la cuenta y la licencia de [!DNL Commerce] determinan lo que puede hacer con la cuenta y si existen derechos de asistencia disponibles.
+
+El propietario de la cuenta, también denominado Propietario de la licencia, administra la cuenta de Commerce clásica y las responsabilidades empresariales asociadas con su licencia. El propietario de la cuenta puede conceder acceso compartido.
+
+Una organización de [!DNL Commerce] es la entidad de soporte técnico de Adobe Experience League a la que están asociados su cuenta de [!DNL Commerce] y los derechos de soporte técnico. Select mantiene a la organización cuando envía o administra [!DNL Commerce] casos de asistencia.
+
+- Si no eres el propietario de la cuenta, [crea tu [!DNL Commerce] cuenta](#create-a-commerce-account) primero y luego pídele al propietario de la cuenta que te conceda [acceso compartido](#providing-shared-access-to-your-commerce-account), lo que te da acceso limitado a la cuenta.
+- Si el propietario de la cuenta no ha iniciado sesión desde agosto de 2022, debe crear un Adobe ID con la misma dirección de correo electrónico que su ID de MAGE. Para poder conceder acceso compartido, deben vincular Adobe ID al ID de IMAGEN. Ver [Iniciar sesión en tu [!DNL Commerce] cuenta](#sign-in-to-your-commerce-account).
+- Si el propietario de la cuenta ha abandonado la compañía, ya no tiene acceso a la cuenta o si necesita transferir la cuenta a una dirección de correo electrónico diferente, use el [proceso de transferencia de cuenta](commerce-account-transfer.md) para transferir la propiedad a un nuevo contacto o dirección de correo electrónico.
+- Si no encuentra su organización [!DNL Commerce] al enviar un [caso de soporte técnico](https://experienceleague.adobe.com/es/docs/support-resources/adobe-support-tools-guide/adobe-commerce-support/adobe-commerce-help-center-user-guide#support-case), verifique lo siguiente:
+  - Confirme que ha seleccionado la organización correcta.
+  - Confirme que su cuenta tiene los derechos de asistencia requeridos.
+  - Si ambos son correctos, póngase en contacto con el Soporte técnico o con el propietario de la cuenta para investigar la asociación entre la cuenta y la organización.
+- Si la licencia ha caducado, los derechos de asistencia no estarán disponibles hasta que se renueve la licencia.
+- Si la licencia se vuelve a reservar con un nuevo contrato o se transfiere a una organización diferente, el nuevo propietario de la licencia debe vincular su Adobe ID al ID de MAGE asociado con la nueva licencia y conceder acceso compartido de nuevo. El acceso compartido desde el ID de MAGE anterior no se transfiere automáticamente.
+
+  Si la nueva reserva también creó una nueva organización de [!DNL Commerce], los usuarios deben enviar casos de asistencia en la nueva organización porque la organización anterior ya no acepta nuevos casos.
+
+## Compartir el acceso a su cuenta de [!DNL Commerce] {#providing-shared-access-to-your-commerce-account}
+
+Los propietarios de cuentas pueden conceder acceso compartido a los empleados y proveedores de servicios de confianza para que trabajen con funciones de soporte y relacionadas con la cuenta, incluidas la apertura y el seguimiento de casos de soporte. El acceso compartido proporciona acceso limitado a su cuenta de [!DNL Commerce]. No transfiere la propiedad ni concede acceso al proyecto de la consola en la nube.
+
+- Si no eres el propietario de la cuenta, [crea tu [!DNL Commerce] cuenta](#create-a-commerce-account) antes de pedirle al propietario de la cuenta que conceda el acceso compartido.
+
+- Si el propietario de la cuenta ha abandonado la compañía o ya no tiene acceso a la cuenta, usa el [proceso de transferencia de cuenta](commerce-account-transfer.md) para transferir la propiedad a un nuevo contacto. El propietario de la cuenta configura el acceso compartido. La compatibilidad no lo configura.
+
+>[!NOTE]
+>
+>Los usuarios compartidos no pueden conceder ni transferir el acceso compartido a otros usuarios.
+
+Para ver los pasos detallados, consulta [Compartir una [!DNL Commerce] cuenta](/help/getting-started/commerce-account-share.md).
+
+>[!MORELIKETHIS]
+>
+>- [Compartir una [!DNL Commerce] cuenta](commerce-account-share.md)—Conceder acceso limitado a usuarios de confianza
+>- [Transferir una cuenta de Adobe Commerce](commerce-account-transfer.md)—Mover la propiedad a una nueva dirección de correo electrónico o contacto
+>- [Protege tu [!DNL Commerce] cuenta](commerce-account-secure.md)—Habilita la autenticación de doble factor
+>- [Guía del usuario de asistencia de Experience League para Adobe Commerce](https://experienceleague.adobe.com/es/docs/support-resources/adobe-support-tools-guide/adobe-commerce-support/adobe-commerce-help-center-user-guide): envíe y administre casos de asistencia
