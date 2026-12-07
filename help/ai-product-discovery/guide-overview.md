@@ -21,7 +21,7 @@ El descubrimiento de productos es la forma en que los compradores encuentran y e
 
 Vea el siguiente vídeo para conocer por qué importa la detección de productos y cómo puede utilizar Adobe Commerce para mejorar la forma en que los agentes de IA acceden, comprenden y relacionan los productos con las intenciones del comprador.
 
->[!VIDEO](https://video.tv.adobe.com/v/3492287)
+>[!VIDEO](https://video.tv.adobe.com/v/3492326?captions=spa)
 
 Los compradores suelen describir una necesidad, un uso o una preferencia en lugar de buscar un nombre de producto o un atributo técnico exacto. Para hacer coincidir esas solicitudes con los productos relevantes, los agentes de IA necesitan información del producto que esté estructurada y sea significativa para los compradores.
 
