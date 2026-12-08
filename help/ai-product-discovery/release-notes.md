@@ -25,7 +25,7 @@ La versión 2.1.4 corrige el inicio de sesión con un Adobe ID cuando el adminis
 
 ### Correcciones y mejoras {#fixes-2-1-4}
 
-![Se ha corregido un problema ](../assets/fix.svg)**Inicio de sesión de Adobe ID en una URL de administración personalizada**: ahora puede iniciar sesión con su Adobe ID cuando la URL de administración utilice un host o puerto diferente a la URL base de la tienda. Anteriormente, se produjo un error al iniciar sesión: `This page must be opened by the catalog-enrichment component.`. No se requieren cambios de configuración.
+![Se ha corregido un problema &#x200B;](../assets/fix.svg)**Inicio de sesión de Adobe ID en una URL de administración personalizada**: ahora puede iniciar sesión con su Adobe ID cuando la URL de administración utilice un host o puerto diferente a la URL base de la tienda. Anteriormente, se produjo un error al iniciar sesión: `This page must be opened by the catalog-enrichment component.`. No se requieren cambios de configuración.
 
 >[!IMPORTANT]
 >
