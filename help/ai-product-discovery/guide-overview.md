@@ -2,9 +2,9 @@
 title: Detección de productos de IA
 description: Descubra cómo el enriquecimiento del catálogo [!DNL Adobe Commerce] y el enriquecimiento del PDP resuelven las lagunas en los datos estructurados del producto y en la copia centrada en el comprador para la detección de productos de IA.
 role: Admin, User, Leader
-source-git-commit: f2cf82dad7ec3c86a3b9a0a5635556ac2e77dd05
+source-git-commit: 1289923f2ce126f0b4dd018715258b3afbf9cb1c
 workflow-type: tm+mt
-source-wordcount: '863'
+source-wordcount: '893'
 ht-degree: 0%
 ---
 # Detección de productos de IA
@@ -18,6 +18,10 @@ El descubrimiento de productos es la forma en que los compradores encuentran y e
 - [!DNL Adobe Commerce] administradores responsables de los datos del catálogo, los servicios y el acceso de administrador.
 
 ## Por qué importa el descubrimiento del producto
+
+Vea el siguiente vídeo para conocer por qué importa la detección de productos y cómo puede utilizar Adobe Commerce para mejorar la forma en que los agentes de IA acceden, comprenden y relacionan los productos con las intenciones del comprador.
+
+>[!VIDEO](https://video.tv.adobe.com/v/3492326?captions=spa)
 
 Los compradores suelen describir una necesidad, un uso o una preferencia en lugar de buscar un nombre de producto o un atributo técnico exacto. Para hacer coincidir esas solicitudes con los productos relevantes, los agentes de IA necesitan información del producto que esté estructurada y sea significativa para los compradores.
 
