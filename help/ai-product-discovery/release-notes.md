@@ -2,9 +2,9 @@
 title: Notas de la versión de AI Product Discovery
 description: Consulte las notas de la versión de AI Product Discovery para ver las funciones de enriquecimiento de catálogos y PDP, correcciones, directrices de actualización, versiones de Commerce compatibles y problemas conocidos.
 feature: Release Notes
-source-git-commit: 0d281690677982d818b19b7402da6e0857eb0a5c
+source-git-commit: 35b6eb0dd9e986bb61c5399873d7e0582f177b67
 workflow-type: tm+mt
-source-wordcount: '763'
+source-wordcount: '890'
 ht-degree: 0%
 ---
 # Notas de la versión de AI Product Discovery
@@ -14,6 +14,22 @@ Estas notas de la versión abarcan las actualizaciones del enriquecimiento del c
 ![Nuevas](../assets/new.svg) nuevas características
 ![Se corrigió el problema](../assets/fix.svg) Correcciones y mejoras
 ![Problema conocido](../assets/bug.svg) Problemas conocidos
+
+## Versión 2.1.4 {#release-2-1-4}
+
+*8 de diciembre de 2026*
+
+[!BADGE Compatible]{type=Informative tooltip="Admitido"} [!DNL Adobe Commerce] 2.4.9, 2.4.8 y 2.4.7 en PHP 8.3 a 8.5.
+
+La versión 2.1.4 corrige el inicio de sesión con un Adobe ID cuando el administrador se proporciona desde un host o puerto diferente a la URL de la base de almacenamiento.
+
+### Correcciones y mejoras {#fixes-2-1-4}
+
+![Se ha corregido un problema ](../assets/fix.svg)**Inicio de sesión de Adobe ID en una URL de administración personalizada**: ahora puede iniciar sesión con su Adobe ID cuando la URL de administración utilice un host o puerto diferente a la URL base de la tienda. Anteriormente, se produjo un error al iniciar sesión: `This page must be opened by the catalog-enrichment component.`. No se requieren cambios de configuración.
+
+>[!IMPORTANT]
+>
+>Si el tema reemplaza la plantilla `app.phtml` de la extensión de enriquecimiento del catálogo, actualice el tema para pasar la solicitud a `CommerceServicesConfig::getCommerceBaseUrl()`, como lo hace la plantilla de extensión. Sin ese cambio, la página de enriquecimiento del catálogo no se carga después de la actualización.
 
 ## Versión 2.1.3 {#release-2-1-3}
 
