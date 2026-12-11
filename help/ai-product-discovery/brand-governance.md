@@ -9,7 +9,7 @@ ht-degree: 1%
 ---
 # Crear reglas de marca de enriquecimiento de catálogo
 
-Las reglas de gobernanza de marca y de gobernanza de marca solo están disponibles para el enriquecimiento de catálogo. No se aplican al enriquecimiento de PDP. Estas reglas definen los requisitos para los nombres de productos y las descripciones generadas por [!DNL Commerce Catalog Agent]. Edite o configure una regla predeterminada para los estándares de marca predeterminados y, a continuación, cree reglas personalizadas para campañas, categorías de productos o submarcas específicas. Seleccione una regla cuando cree un trabajo de [Enriquecimiento de catálogo](catalog-enrichment.md).
+Las reglas de gobernanza de marca y de gobernanza de marca solo están disponibles para el enriquecimiento de catálogo. No se aplican al enriquecimiento de PDP. Estas reglas definen los requisitos para los nombres de productos y las descripciones generadas por [!DNL Commerce Catalog Agent]. Edite o configure una regla predeterminada para los estándares de marca predeterminados y, a continuación, cree reglas personalizadas para campañas, categorías de productos o submarcas específicas. Select creó una regla al crear un trabajo de [Enriquecimiento de catálogo](catalog-enrichment.md).
 
 ## Gobernanza de marca abierta
 
@@ -34,7 +34,7 @@ Cada instancia de [!DNL Adobe Commerce] tiene exactamente una regla predetermina
 
 ### Reglas personalizadas
 
-Puede crear cualquier número de reglas personalizadas para una campaña, categoría de producto o submarca. Una regla personalizada no se aplica automáticamente. Selecciónelo al crear un trabajo de enriquecimiento de catálogo.
+Puede crear cualquier número de reglas personalizadas para una campaña, categoría de producto o submarca. Una regla personalizada no se aplica automáticamente. Select al crear un trabajo de enriquecimiento de catálogo.
 
 Una regla personalizada no hereda valores de la regla predeterminada. Al crear una regla personalizada, puede copiar los valores actuales de la regla predeterminada como punto de partida único. Los cambios posteriores en la regla predeterminada no actualizan la regla personalizada.
 
