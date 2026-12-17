@@ -21,8 +21,8 @@ feature_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-last-update: 2026-11-20
-source-git-commit: cf5a7bc3eb73bd404deb72fe67842543bf7b0931
+last-update: 2026-12-15
+source-git-commit: 648b117fa9f876d19569b1185b22a8b041ef7f14
 workflow-type: tm+mt
 source-wordcount: '48'
 ht-degree: 0%
