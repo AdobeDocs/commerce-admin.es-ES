@@ -29,7 +29,7 @@ level_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: acc7571574eb9c7e96911266897350a77913488e
+source-git-commit: 25248751a94355dc814e4e554641f8157fcaa6b4
 workflow-type: tm+mt
 source-wordcount: '676'
 ht-degree: 3%
@@ -79,7 +79,7 @@ El [representante de ventas](account-company-manage.md) asignado como contacto p
 
 1. Complete la sección **[!UICONTROL Company Status Change]**:
 
-   - Establezca **[!UICONTROL Company Status Change for Email Recipient]** en el [contacto de tienda](../getting-started/store-details.md#store-email-addresses) al que se le notificará cuando cambie el estado de una compañía.
+   - Establezca **[!UICONTROL Company Status Change Email Recipient]** en el [contacto de tienda](../getting-started/store-details.md#store-email-addresses) al que se le notificará cuando cambie el estado de una compañía.
 
    - En el campo **[!UICONTROL Send Company Status Change Email Copy To]**, escriba la dirección de correo electrónico de cada persona que vaya a recibir una copia de la notificación de cambio de estado. Separe varias direcciones de correo electrónico con una coma.
 

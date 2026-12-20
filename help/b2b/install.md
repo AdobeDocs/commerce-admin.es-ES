@@ -36,7 +36,7 @@ level_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: acc7571574eb9c7e96911266897350a77913488e
+source-git-commit: 25248751a94355dc814e4e554641f8157fcaa6b4
 workflow-type: tm+mt
 source-wordcount: '1322'
 ht-degree: 0%
@@ -80,7 +80,7 @@ La extensión B2B de Adobe Commerce `magento/extension-b2b` está disponible par
 
 >[!ENDSHADEBOX]
 
-Instale la extensión B2B (`magento/b2b-extension`) mediante Composer. La extensión es un metapaquete de compositor que incluye la colección de módulos que habilitan las capacidades B2B para una instancia de Adobe Commerce. Para obtener una lista de los módulos incluidos, consulte [Paquetes B2B](packages.md).
+Instale la extensión B2B (`magento/extension-b2b`) mediante Composer. La extensión es un metapaquete de compositor que incluye la colección de módulos que habilitan las capacidades B2B para una instancia de Adobe Commerce. Para obtener una lista de los módulos incluidos, consulte [Paquetes B2B](packages.md).
 
 >[!BEGINTABS]
 
@@ -218,7 +218,7 @@ Evite posibles problemas o retrasos en el procesamiento agregando los siguientes
 
 - `--batch-size <value>`: permite limitar los recursos del sistema consumidos por los consumidores (CPU, memoria). El uso de lotes más pequeños reduce el uso de recursos y, por lo tanto, ralentiza el procesamiento.  Si se especifica, los mensajes de una cola se consumen en lotes de `<value>` cada uno. Esta opción solo se aplica al consumidor de lotes. Si `--batch-size` no está definido, el consumidor por lotes recibe todos los mensajes disponibles en una cola.
 
-Para obtener información acerca de opciones de configuración adicionales, vea [Specific-configuration](https://experienceleague.adobe.com//en/docs/commerce-operations/configuration-guide/message-queues/manage-message-queues?lang=es#specific-configuration).
+Para obtener información acerca de opciones de configuración adicionales, vea [Specific-configuration](https://experienceleague.adobe.com/es/docs/commerce-operations/configuration-guide/message-queues/manage-message-queues#specific-configuration).
 
 ### Iniciar consumidores de mensajes
 

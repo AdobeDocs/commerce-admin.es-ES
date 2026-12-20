@@ -34,9 +34,9 @@ topic_v2:
     internal-label: Security
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: acc7571574eb9c7e96911266897350a77913488e
+source-git-commit: 99c63c81b0c8211bb765e4da970f71fc31df7713
 workflow-type: tm+mt
-source-wordcount: '1203'
+source-wordcount: '1269'
 ht-degree: 0%
 ---
 # Análisis de seguridad
@@ -204,7 +204,11 @@ Para configurar la Herramienta de análisis de seguridad para su sitio de Adobe 
 
 1. Escriba el **[!UICONTROL Email Address]** en el que desea recibir las notificaciones de análisis completados y actualizaciones de seguridad.
 
-   ![Dirección de correo electrónico](./assets/scan-notification-email.png){width="400" zoomable="yes"}
+>
+>
+>Solo la cuenta que configuró el análisis de un sitio puede ver sus informes en el [panel de análisis de seguridad](https://account.magento.com/scanner/websites/grid/). Otros usuarios pueden configurar sus propios análisis para ver los informes en línea. Para compartir los informes de análisis por correo electrónico, especifique los destinatarios en el campo **[!UICONTROL Receive report notifications and security updates at]** al configurar el análisis automático.
+
+    ![Dirección de correo electrónico](./assets/scan-notification-email.png){width=&quot;400&quot; zoomable=&quot;yes&quot;}
 
 1. Una vez finalizado, haga clic en **[!UICONTROL Submit]**.
 

@@ -36,9 +36,9 @@ level_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: acc7571574eb9c7e96911266897350a77913488e
+source-git-commit: 25248751a94355dc814e4e554641f8157fcaa6b4
 workflow-type: tm+mt
-source-wordcount: '597'
+source-wordcount: '598'
 ht-degree: 0%
 ---
 # Resumen del catálogo compartido
@@ -91,6 +91,6 @@ Los [controles de acciones](../getting-started/admin-actions-control.md) de la e
 | [!UICONTROL Customer Tax Class] | La clase de impuesto asignada al grupo de clientes correspondiente. Esta columna no aparece en la cuadrícula predeterminada, pero se puede agregar cambiando el diseño de la columna. |
 | [!UICONTROL Created At] | La fecha y la hora de creación del catálogo compartido. |
 | [!UICONTROL Created By] | El nombre y los apellidos del administrador de la tienda que creó el catálogo compartido. |
-| [!UICONTROL Action] | Enumera las acciones que se aplicarán a los catálogos seleccionados. Opciones: `Set Pricing and Structure` / `Assign Companies` / `General Settings` / `Delete` |
+| [!UICONTROL Action] | Enumera las acciones que se pueden aplicar a los catálogos seleccionados. Opciones: `Set Pricing and Structure` / `Assign Companies` / `General Settings` / `Delete` |
 
 {style="table-layout:auto"}

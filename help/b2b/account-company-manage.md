@@ -45,7 +45,7 @@ topic_v2:
     internal-label: Reporting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: a7f68c3aa26f7be14a6a247ba8f7c8c032421b46
+source-git-commit: 25248751a94355dc814e4e554641f8157fcaa6b4
 workflow-type: tm+mt
 source-wordcount: '2804'
 ht-degree: 0%
@@ -83,11 +83,11 @@ Puede administrar cuentas de forma individual o en grupos.
 
 - Vea o cambie las opciones de configuración de una cuenta de compañía individual seleccionando **[!UICONTROL Edit]** en la columna **[!UICONTROL Action]** del registro de cuenta de compañía.
 
-  ![Seleccionar acción para aplicar a las empresas seleccionadas](assets/companies-change-settings-edit-selection.png){width="675" zoomable="yes"}
+  ![Acción de Select que se aplicará a las empresas seleccionadas](assets/companies-change-settings-edit-selection.png){width="675" zoomable="yes"}
 
-- Ver o cambiar un grupo de cuentas de compañía seleccionadas mediante las opciones disponibles en el control [!UICONTROL Actions]** situado sobre la cuadrícula.
+- Ver o cambiar un grupo de cuentas de compañía seleccionadas mediante las opciones disponibles en el control [!UICONTROL Actions] situado sobre la cuadrícula.
 
-  ![Seleccionar acción para aplicar a las empresas seleccionadas](assets/companies-change-settings-mass-action-selection.png){width="675" zoomable="yes"}
+  ![Acción de Select que se aplicará a las empresas seleccionadas](assets/companies-change-settings-mass-action-selection.png){width="675" zoomable="yes"}
 
 Consulte las secciones siguientes para obtener instrucciones sobre cómo aplicar cada acción.
 
@@ -120,7 +120,7 @@ Método 2: **De la página de edición de la cuenta**
 
 1. En la columna _Acciones_ del extremo derecho, seleccione [!UICONTROL **Editar**].
 
-1. Seleccione la ficha [!UICONTROL **Información de la cuenta**].
+1. Select usa la ficha [!UICONTROL **Información de la cuenta**].
 
 1. Establezca [!UICONTROL **Cliente activo**] en `Yes` o `No`.
 
@@ -206,7 +206,7 @@ Método 2: **edición completa**
 
 1. En la cuadrícula, busque el registro de empresa que desea editar.
 
-1. Seleccione **[!UICONTROL Edit]** de la columna _[!UICONTROL Action]_.
+1. Select **[!UICONTROL Edit]** de la columna _[!UICONTROL Action]_.
 
 1. Realice los cambios necesarios en la información de la compañía.
 

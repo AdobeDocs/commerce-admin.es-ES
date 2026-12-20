@@ -31,9 +31,9 @@ level_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: acc7571574eb9c7e96911266897350a77913488e
+source-git-commit: 25248751a94355dc814e4e554641f8157fcaa6b4
 workflow-type: tm+mt
-source-wordcount: '658'
+source-wordcount: '656'
 ht-degree: 0%
 ---
 # Reglas de aprobación de pedidos de compra
@@ -71,7 +71,7 @@ Para crear una regla de aprobación, un cliente completa los siguientes pasos:
 
 1. Si es necesario, cambia la regla de **[!UICONTROL Enabled]** a **[!UICONTROL Disabled]**.
 
-   La regla está tan habilitada como la predeterminada, pero un cliente puede crear la regla con una configuración deshabilitada y luego habilitarla más tarde cuando esté listo para aplicarla.
+   La regla está habilitada de forma predeterminada, pero un cliente puede crear la regla con una configuración deshabilitada y luego habilitarla más tarde cuando esté listo para aplicarla.
 
 1. Para **[!UICONTROL Rule name]**, escribe un nombre corto pero descriptivo para la regla, como `Orders less than $100`.
 
