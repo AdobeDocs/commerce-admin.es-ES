@@ -42,9 +42,9 @@ topic_v2:
     internal-label: Insights
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: acc7571574eb9c7e96911266897350a77913488e
+source-git-commit: 25248751a94355dc814e4e554641f8157fcaa6b4
 workflow-type: tm+mt
-source-wordcount: '1285'
+source-wordcount: '1241'
 ht-degree: 0%
 ---
 # Caso de uso y flujos de trabajo de plantillas de oferta
@@ -84,9 +84,7 @@ El comprador o el vendedor pueden iniciar las plantillas de presupuesto.
 
   ![El vendedor está iniciando una cotización de comprador desde la cuadrícula de cotizaciones del administrador](./assets/quote-template-create-from-grid.png){width="700" zoomable="yes"}
 
-  Cuando el vendedor crea la plantilla de oferta, la fecha de caducidad (campo [!UICONTROL Valid until]) es de 180 días de forma predeterminada. Si el comprador ha creado la plantilla, la fecha de caducidad está en blanco.  El comprador debe establecer la fecha de caducidad antes de devolver la plantilla al comprador para que la revise.
-
-  Cuando el vendedor crea la plantilla de oferta, la fecha de caducidad (campo *[!UICONTROL Valid until]*) es de 180 días de forma predeterminada. Si el comprador ha creado la plantilla, la fecha de caducidad está en blanco.  El comprador debe establecer la fecha de caducidad antes de devolver la plantilla al comprador para que la revise.
+  Cuando el vendedor crea la plantilla de oferta, la fecha de caducidad (campo *[!UICONTROL Valid until]*) es de 180 días de forma predeterminada. Si el comprador ha creado la plantilla, la fecha de caducidad está en blanco. El comprador debe establecer la fecha de caducidad antes de devolver la plantilla al vendedor para que la revise.
 
 **Paso 2: Revisión y negociación de presupuesto (Revisar)**
 

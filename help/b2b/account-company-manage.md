@@ -45,24 +45,24 @@ topic_v2:
     internal-label: Reporting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: a7f68c3aa26f7be14a6a247ba8f7c8c032421b46
+source-git-commit: 25248751a94355dc814e4e554641f8157fcaa6b4
 workflow-type: tm+mt
 source-wordcount: '2804'
 ht-degree: 0%
 ---
 # Administrar cuentas de empresa
 
-La página _[!UICONTROL Companies]_&#x200B;enumera todas las cuentas de compañía actuales, independientemente del estado. Cualquier solicitud de aprobación pendiente aparecerá en la parte superior de la lista.
+La página _[!UICONTROL Companies]_enumera todas las cuentas de compañía actuales, independientemente del estado. Cualquier solicitud de aprobación pendiente aparecerá en la parte superior de la lista.
 
 ![Cuadrícula de compañías](./assets/companies-grid-view.png){width="700" zoomable="yes"}
 
 Utilice el control *[!UICONTROL Columns]* para personalizar las columnas mostradas en la cuadrícula. Personalice las empresas mostradas en la vista mediante las funciones de búsqueda y filtrado.
 
-- Busque compañías en la cuadrícula **Compañías** usando _[!UICONTROL Search]_. La búsqueda indiza las columnas **Nombre de la compañía**&#x200B;y **Principal**.
+- Busque compañías en la cuadrícula **Compañías** usando _[!UICONTROL Search]_. La búsqueda indiza las columnas **Nombre de la compañía**y **Principal**.
 
 - Personalice la vista para incluir registros que cumplan criterios específicos utilizando [!UICONTROL Filter]. Por ejemplo, si el sitio B2B está configurado para administrar cuentas de una sola compañía y [jerarquías de compañías](manage-companies.md), puede filtrar por `[!UICONTROL Company Type - Company]` para mostrar solo compañías individuales, o por `[!UICONTROL Company Type - Parent]` para mostrar solo la compañía principal de cada jerarquía.
 
-Aplicar una acción a varios registros de compañía utilizando el control _[!UICONTROL Actions]_&#x200B;sobre la cuadrícula. Por ejemplo: en lugar de aprobar cada solicitud individual de empresa, puede seleccionar varias solicitudes para activar las cuentas en una sola acción. Las acciones disponibles dependen de los [permisos](../systems/permissions.md) para la función asignada a su cuenta de usuario administrador.
+Aplicar una acción a varios registros de compañía utilizando el control _[!UICONTROL Actions]_sobre la cuadrícula. Por ejemplo: en lugar de aprobar cada solicitud individual de empresa, puede seleccionar varias solicitudes para activar las cuentas en una sola acción. Las acciones disponibles dependen de los [permisos](../systems/permissions.md) para la función asignada a su cuenta de usuario administrador.
 
 ## Recursos de funciones de compañía
 
@@ -83,11 +83,11 @@ Puede administrar cuentas de forma individual o en grupos.
 
 - Vea o cambie las opciones de configuración de una cuenta de compañía individual seleccionando **[!UICONTROL Edit]** en la columna **[!UICONTROL Action]** del registro de cuenta de compañía.
 
-  ![Seleccionar acción para aplicar a las empresas seleccionadas](assets/companies-change-settings-edit-selection.png){width="675" zoomable="yes"}
+  ![Acción de Select que se aplicará a las empresas seleccionadas](assets/companies-change-settings-edit-selection.png){width="675" zoomable="yes"}
 
-- Ver o cambiar un grupo de cuentas de compañía seleccionadas mediante las opciones disponibles en el control [!UICONTROL Actions]** situado sobre la cuadrícula.
+- Ver o cambiar un grupo de cuentas de compañía seleccionadas mediante las opciones disponibles en el control [!UICONTROL Actions] situado sobre la cuadrícula.
 
-  ![Seleccionar acción para aplicar a las empresas seleccionadas](assets/companies-change-settings-mass-action-selection.png){width="675" zoomable="yes"}
+  ![Acción de Select que se aplicará a las empresas seleccionadas](assets/companies-change-settings-mass-action-selection.png){width="675" zoomable="yes"}
 
 Consulte las secciones siguientes para obtener instrucciones sobre cómo aplicar cada acción.
 
@@ -120,7 +120,7 @@ Método 2: **De la página de edición de la cuenta**
 
 1. En la columna _Acciones_ del extremo derecho, seleccione [!UICONTROL **Editar**].
 
-1. Seleccione la ficha [!UICONTROL **Información de la cuenta**].
+1. Select usa la ficha [!UICONTROL **Información de la cuenta**].
 
 1. Establezca [!UICONTROL **Cliente activo**] en `Yes` o `No`.
 
@@ -206,7 +206,7 @@ Método 2: **edición completa**
 
 1. En la cuadrícula, busque el registro de empresa que desea editar.
 
-1. Seleccione **[!UICONTROL Edit]** de la columna _[!UICONTROL Action]_.
+1. Select **[!UICONTROL Edit]** de la columna _[!UICONTROL Action]_.
 
 1. Realice los cambios necesarios en la información de la compañía.
 
@@ -248,7 +248,7 @@ El administrador de la empresa y también un administrador de la tienda pueden m
 
 Para obtener más información sobre la administración de cuentas de empresa, consulte este vídeo:
 
->[!VIDEO](https://video.tv.adobe.com/v/3410770?captions=spa&quality=12&learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/344447?quality=12&learn=on)
 
 ## Administración de empresa
 
@@ -260,7 +260,7 @@ Consulte [Administrar la jerarquía de la compañía](manage-company-hierarchy.m
 
 ## Administrar configuración de vista de catálogo
 
-Con la extensión [!DNL Adobe Commerce Optimizer Connector for B2B] instalada, la sección _[!UICONTROL Catalog Views]_&#x200B;de una cuenta de compañía muestra las vistas de catálogo [!DNL Adobe Commerce Optimizer] proyectadas desde el catálogo compartido asignado a la compañía y le permite administrar las claves de acceso restringido que las protegen.
+Con la extensión [!DNL Adobe Commerce Optimizer Connector for B2B] instalada, la sección _[!UICONTROL Catalog Views]_de una cuenta de compañía muestra las vistas de catálogo [!DNL Adobe Commerce Optimizer] proyectadas desde el catálogo compartido asignado a la compañía y le permite administrar las claves de acceso restringido que las protegen.
 
 1. En la barra lateral _Admin_, vaya a **[!UICONTROL Customers]** > **[!UICONTROL Companies]**.
 
