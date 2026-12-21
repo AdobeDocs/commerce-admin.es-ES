@@ -56,7 +56,7 @@ Puede definir un atributo de categoría como uno de los siguientes tipos:
 
 ## Administrar atributos de categoría
 
-La página _[!UICONTROL Category Attributes]_muestra los atributos disponibles para las categorías.
+La página _[!UICONTROL Category Attributes]_&#x200B;muestra los atributos disponibles para las categorías.
 
 ![Cuadrícula de atributos de categoría](./assets/category-attributes-grid.png){width="600" zoomable="yes"}
 
@@ -71,7 +71,7 @@ La cuadrícula contiene la siguiente información:
 
 {style="table-layout:auto"}
 
-Use los [controles de filtro](../getting-started/admin-grid-controls.md) para buscar un atributo de categoría en la cuadrícula. Utilice el menú **[!UICONTROL Select]** de la columna _[!UICONTROL Action]_para administrar un atributo.
+Use los [controles de filtro](../getting-started/admin-grid-controls.md) para buscar un atributo de categoría en la cuadrícula. Utilice el menú **[!UICONTROL Select]** de la columna _[!UICONTROL Action]_&#x200B;para administrar un atributo.
 
 ## Crear un atributo de categoría
 
