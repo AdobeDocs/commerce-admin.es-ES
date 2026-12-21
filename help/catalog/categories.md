@@ -30,13 +30,11 @@ topic_v2:
     internal-label: Troubleshooting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: a3817847081e56272e3677dede02d992e760a2d4
+source-git-commit: 141c7ead6ed329ad6754227ab978abd9d6e44328
 workflow-type: tm+mt
-source-wordcount: 215
-ht-degree: 3%
-
+source-wordcount: '255'
+ht-degree: 2%
 ---
-
 # Resumen de categorías
 
 Antes de añadir productos al catálogo, debe establecer la estructura básica de categorías del catálogo. Los productos se pueden asignar a cero o más categorías. Normalmente, las categorías se crean por adelantado, antes de que los productos se añadan al catálogo. Sin embargo, también puede agregar categorías _sobre la marcha_ al crear un producto. La estructura de categorías del catálogo se refleja en el menú principal o en la [navegación superior](navigation-top.md) de la tienda.
@@ -57,9 +55,11 @@ Antes de añadir productos al catálogo, debe establecer la estructura básica d
 >
 >Los administradores restringidos no tienen acceso a las categorías raíz y no pueden crear subcategorías, a menos que tengan acceso a todos los sitios web.
 
+Los atributos de categoría proporcionan campos adicionales que puede utilizar para describir las categorías del catálogo. Los atributos disponibles al configurar una categoría se crean y administran como parte de la configuración de la vista de tienda. Para obtener más información, consulte [Atributos de categoría](categories-attributes.md).
+
 ## Solución de problemas de recursos
 
 Para obtener ayuda sobre la resolución de problemas de categorías, consulte los siguientes artículos de la Base de conocimiento de asistencia de Commerce:
 
-- [Los cambios en las categorías no se guardan](https://experienceleague.adobe.com/es/docs/commerce-knowledge-base/kb/troubleshooting/miscellaneous/changes-to-categories-are-not-being-saved)
-- [El menú principal (Categorías) no se muestra en las subpáginas que tengan activada la opción Rápidamente](https://experienceleague.adobe.com/es/docs/experience-cloud-kcs/kbarticles/ka-40708)
+- [Los cambios en las categorías no se guardan](https://experienceleague.adobe.com/en/docs/commerce-knowledge-base/kb/troubleshooting/miscellaneous/changes-to-categories-are-not-being-saved)
+- [El menú principal (Categorías) no se muestra en las subpáginas que tengan activada la opción Rápidamente](https://experienceleague.adobe.com/en/docs/experience-cloud-kcs/kbarticles/ka-40708)
