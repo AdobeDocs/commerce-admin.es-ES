@@ -145,7 +145,7 @@ Defina también cualquier palabra clave y atributo asociado, como:
 
 1. Si desea que la página de categoría incluya la sección _`Filter by Attribute`_de navegación por capas, establezca **[!UICONTROL Anchor]**&#x200B;en `Yes`.
 
-1. Para las opciones **[!UICONTROL Available Product Listing Sort By]**, seleccione uno o más de los valores disponibles para que los clientes ordenen la lista. Esta configuración no se aplica al [!DNL Live Search] [widget de página de lista de productos](https://experienceleague.adobe.com/en/docs/commerce/live-search/live-search-storefront/plp-styling).
+1. Para las opciones **[!UICONTROL Available Product Listing Sort By]**, seleccione uno o más de los valores disponibles para que los clientes ordenen la lista. Esta configuración no se aplica al [!DNL Live Search] [widget de página de lista de productos](https://experienceleague.adobe.com/es/docs/commerce/live-search/live-search-storefront/plp-styling).
 
    De forma predeterminada, se incluyen todos los valores disponibles. Para cambiar las selecciones, anule la selección de la casilla **[!UICONTROL Use All]**. Por ejemplo, los valores pueden incluir:
 
@@ -153,7 +153,7 @@ Defina también cualquier palabra clave y atributo asociado, como:
    - `Product Name`
    - `Price`
 
-1. Para establecer el criterio de ordenación predeterminado de la categoría, elija el valor **[!UICONTROL Default Product Listing Sort By]**. Esta configuración no se aplica al [!DNL Live Search] [widget de página de lista de productos](https://experienceleague.adobe.com/en/docs/commerce/live-search/live-search-storefront/plp-styling).
+1. Para establecer el criterio de ordenación predeterminado de la categoría, elija el valor **[!UICONTROL Default Product Listing Sort By]**. Esta configuración no se aplica al [!DNL Live Search] [widget de página de lista de productos](https://experienceleague.adobe.com/es/docs/commerce/live-search/live-search-storefront/plp-styling).
 
 1. Para cambiar la configuración predeterminada de la navegación por capas [price step](navigation-layered.md#configure-price-navigation), haga lo siguiente:
 
@@ -221,7 +221,7 @@ Defina también cualquier palabra clave y atributo asociado, como:
 
 >[!NOTE]
 >
->Esta característica está disponible para **Adobe Commerce en la nube o local** integrado con Adobe Commerce Optimizer mediante [[!DNL Adobe Commerce Optimizer Connector]](https://experienceleague.adobe.com/en/docs/commerce/aco-optimizer-connector/overview).
+>Esta característica está disponible para **Adobe Commerce en la nube o local** integrado con Adobe Commerce Optimizer mediante [[!DNL Adobe Commerce Optimizer Connector]](https://experienceleague.adobe.com/es/docs/commerce/aco-optimizer-connector/overview).
 
 Los atributos de categoría son campos que describen las categorías del catálogo. Por ejemplo, una categoría puede tener un subtítulo o un resumen. Los atributos disponibles al configurar una categoría están determinados por la configuración de la vista de tienda.
 Para obtener más información acerca de cómo crear y administrar estos atributos, vea [Atributos de categoría](categories-attributes.md).
