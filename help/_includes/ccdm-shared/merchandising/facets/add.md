@@ -1,7 +1,7 @@
 ---
-source-git-commit: c5e3739c5246f77fb7e601d31f0e20485911775d
+source-git-commit: c38e798aa6f2c49b715d3a442827292ce7f73590
 workflow-type: tm+mt
-source-wordcount: '463'
+source-wordcount: '430'
 ht-degree: 0%
 ---
 <!--
@@ -28,7 +28,7 @@ Cualquier atributo de producto filtrable puede utilizarse como faceta. Las facet
    - En la lista *Atributos de facetas*, elija el atributo de producto que desee usar como faceta y haga clic en **Agregar**.
    - Para buscar un atributo de producto específico, escriba los primeros caracteres del nombre del atributo en el cuadro *Buscar*. A continuación, haga clic en **Agregar**.
 
-   La faceta se agrega al final de la lista *Facetas dinámicas* y el botón *Publicar cambios* pasa a estar disponible.
+   La faceta se agrega al final de la lista *Facetas dinámicas*.
 
 1. Si la faceta que desea agregar no se encuentra, use la [API de metadatos](https://developer.adobe.com/commerce/services/reference/rest/#tag/Metadata){target="_blank"} para establecer el parámetro `filterable`:
 
@@ -71,12 +71,8 @@ El fijador cambia de color cuando se hace clic y se usa para mover la faceta a l
 1. Busque la faceta en la lista y haga clic en el selector más (![Más](/help/assets/ccdm-shared/recommendations/btn-more.png)).
 1. Haga clic en **Eliminar**.
 1. Cuando se le pida que confirme, haga clic en **Eliminar faceta**.
-La faceta se eliminará de la tienda una vez publicados los cambios.
 
-## Publicar cambios
-
-1. Para actualizar la tienda con los cambios, haz clic en **[!UICONTROL Publish]**.
-1. Espera unos 15 minutos para que las actualizaciones aparezcan en tu tienda.
+   La faceta eliminada desaparece de la tienda inmediatamente.
 
 ## Más información
 

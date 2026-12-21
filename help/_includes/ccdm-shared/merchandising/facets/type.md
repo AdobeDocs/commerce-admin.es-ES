@@ -1,7 +1,7 @@
 ---
-source-git-commit: c5e3739c5246f77fb7e601d31f0e20485911775d
+source-git-commit: c38e798aa6f2c49b715d3a442827292ce7f73590
 workflow-type: tm+mt
-source-wordcount: '209'
+source-wordcount: '235'
 ht-degree: 0%
 ---
 <!--
@@ -20,7 +20,7 @@ Las facetas vienen en una variedad de tipos y aparecen en la lista *Filtros* sol
 
 - Facetas ancladas: las facetas más utilizadas se pueden anclar en la parte superior de la lista. Las facetas restantes se enumeran en *Tipo de orden* después de las facetas ancladas.
 - Facetas dinámicas: atributos de producto que [Adobe AI](https://business.adobe.com/es/ai.html) encuentra más relevantes para un conjunto de productos y una consulta. El cálculo tiene en cuenta los metadatos de atributos de todo el catálogo y determina, en el momento de la consulta, las facetas más relevantes para la misma.
-- Facetas de precio: devuelven productos por rango de precios. Puede especificar el número de selecciones y el intervalo de intervalo de precios en el área de trabajo [*Configuración*](https://experienceleague.adobe.com/es/docs/commerce/optimizer/settings).
+- Facetas de precio: devuelven productos por rango de precios. En el área de trabajo [*Configuración*](https://experienceleague.adobe.com/es/docs/commerce/optimizer/settings), especifique el número de selecciones y el valor de intervalo para cada rango de precios. Los valores predeterminados son 8 selecciones con un valor de intervalo de 5. La configuración actualizada tarda unos 15 minutos en aparecer en la tienda.
 
 ## Etiquetas de faceta
 

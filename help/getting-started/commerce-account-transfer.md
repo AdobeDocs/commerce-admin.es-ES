@@ -29,14 +29,20 @@ level_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 55f9389c51fd4e1f9aa2475ad999c79f5f7f00df
+source-git-commit: 3fc2ca341785d1b5c03897794c49501b73338c85
 workflow-type: tm+mt
-source-wordcount: '1677'
+source-wordcount: '1836'
 ht-degree: 0%
 ---
 # Transferir una cuenta de Adobe Commerce
 
 A medida que cambien las responsabilidades comerciales, es posible que tenga que transferir su cuenta de Adobe Commerce a un nuevo propietario o a otra dirección de correo electrónico. Esta transferencia requiere un cambio en el correo electrónico del usuario principal asociado a la cuenta.
+
+>[!NOTE]
+>
+>Utilice los pasos siguientes solo para transferencias de licencias estándar de un usuario a otro dentro de la misma organización.
+>
+>Si su transferencia implica un nuevo contrato o un cambio organizativo como una reestructuración, fusión o adquisición, consulte [Transferencia de licencia debido a una reestructuración](https://experienceleague.adobe.com/es/docs/experience-cloud-kcs/kbarticles/ka-25234) o [enviar una solicitud de soporte](https://experienceleague.adobe.com/es/docs/support-resources/adobe-support-tools-guide/adobe-commerce-support/adobe-commerce-help-center-user-guide#support-case). Incluya los detalles del contrato para que el Soporte de Adobe Commerce pueda evaluar la estructura de la cuenta.
 
 La siguiente información describe el proceso para transferir una cuenta de Adobe Commerce (MAGEID). No incluye cambios en Adobe Commerce sobre la propiedad del proyecto de infraestructura en la nube o la propiedad de [!DNL New Relic]. Para obtener más información sobre el acceso a proyectos en la nube, consulte [Administrar el acceso de usuarios](https://experienceleague.adobe.com/es/docs/commerce-on-cloud/user-guide/project/user-access) en la _Guía de Commerce en infraestructura en la nube_.
 
@@ -198,11 +204,14 @@ Una vez que el nuevo propietario haya configurado correctamente su Adobe ID con 
 
 Una vez que el nuevo propietario verifique la dirección de correo electrónico, continúe con [Pasos finales](#final-steps) para que el Soporte técnico de Adobe Commerce pueda actualizar los registros de cuenta como el perfil [[!DNL Commerce Marketplace]](https://commercemarketplace.adobe.com/).
 
-## ¿Necesitas ayuda con la transferencia de tu cuenta?**
+## ¿Necesita ayuda con la transferencia de su cuenta?
 
-Si ninguno de los tipos de transferencia anteriores coincide con su situación o no puede acceder a la dirección de correo electrónico del propietario actual, envíe un ticket de asistencia de Adobe Commerce.
+Envíe un ticket de asistencia de Adobe Commerce si se aplica cualquiera de las siguientes condiciones:
+* La transferencia de licencias implica un nuevo contrato o un cambio en la organización, como una reestructuración, reorganización, fusión o adquisición. Para obtener instrucciones, vea [Transferencia de licencias debido a la reestructuración](https://experienceleague.adobe.com/es/docs/experience-cloud-kcs/kbarticles/ka-25234).
+* Ninguno de los tipos de transferencia anteriores coincide con su situación.
+* No puede acceder a la dirección de correo electrónico del propietario actual y su equipo de TI no puede configurar el reenvío de correo electrónico.
 
-En su solicitud, explique qué tipo de transferencia no se aplica y si el correo electrónico del propietario actual es accesible. Incluya los MAGEID del propietario actual y del nuevo propietario, los Adobe ID y las direcciones de correo electrónico asociadas, si las conoce. El Soporte de Adobe puede revisar su situación y aconsejarle sobre los siguientes pasos.
+En su [solicitud de soporte](https://experienceleague.adobe.com/es/docs/support-resources/adobe-support-tools-guide/adobe-commerce-support/adobe-commerce-help-center-user-guide#support-case), explique por qué la transferencia no corresponde a los tipos de transferencia estándar. Incluya cualquier detalle del contrato que tenga, junto con el MAGEID, Adobe ID y la dirección de correo electrónico asociada para los propietarios actuales y nuevos, si se conoce.
 
 ## Pasos finales
 
