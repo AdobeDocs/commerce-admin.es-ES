@@ -29,9 +29,9 @@ level_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: acc7571574eb9c7e96911266897350a77913488e
+source-git-commit: 6a973605e6ddafea6237509e28d0b42b699d3355
 workflow-type: tm+mt
-source-wordcount: '249'
+source-wordcount: '288'
 ht-degree: 3%
 ---
 # [!UICONTROL Customers] > [!UICONTROL Wish List]
@@ -52,6 +52,7 @@ ht-degree: 3%
 |--- |--- |--- |
 | [!UICONTROL Enabled] | Vista de tienda | Activa el módulo de la lista de artículos deseados de la tienda. Opciones: `Yes` / `No` |
 | [!UICONTROL Show in Sidebar] | Vista de tienda | Especifica la visibilidad de las listas de deseos en la barra lateral. <br/>Opciones: `Yes` / `No` |
+| [!UICONTROL Allow Out-of-Stock Products in Wish Lists] | Sitio web | ![Adobe Commerce](../../assets/adobe-logo.svg) (solo Adobe Commerce as a Cloud Service) Determina si los compradores pueden agregar productos sin existencias a las listas de deseos. Esta configuración solo afecta al comportamiento de la lista de deseos. No cambia la visibilidad del catálogo ni la comerciabilidad del producto. Opciones: `Yes` / `No` |
 | [!UICONTROL Enable Multiple Wish Lists] | Vista de tienda | ![Adobe Commerce](../../assets/adobe-logo.svg) (solo Adobe Commerce) Cuando se establece en `Yes`, permite a los clientes crear y mantener varias listas de deseos. Opciones: `Yes` / `No` |
 | [!UICONTROL Number of Multiple Wish Lists] | Vista de tienda | ![Adobe Commerce](../../assets/adobe-logo.svg) (solo Adobe Commerce): si se habilitan varias listas de deseos, determina la cantidad máxima de listas de deseos que los clientes pueden tener asociadas a su cuenta. |
 
